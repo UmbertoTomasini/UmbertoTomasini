@@ -12,12 +12,8 @@ Previously completed a [PhD at EPFL](https://infoscience.epfl.ch/entities/public
 - LinkedIn: [umberto-maria-tomasini](https://www.linkedin.com/in/umberto-maria-tomasini-4289671aa/)
 - X: [@umt841](https://x.com/umt841)
 
-**Selected Releases & Code**
+**Selected Releases**
 
 - **[Clipstral](https://huggingface.co/mistralai/mistral-multimodal-embed-1B)** — State-of-the-art image and video embedding model (Mistral AI)
 - **[vstar-classification](https://huggingface.co/datasets/mistralai/vstar-classification)** — Image classification benchmark dataset (Mistral AI)
-- **[sparse_hierarchy_model](https://github.com/UmbertoTomasini/sparse_hierarchy_model)** — Code for *How Deep Networks Learn Sparse and Hierarchical Data* (ICML 2024 Spotlight)
-- **[random-hierarchy-model](https://github.com/UmbertoTomasini/random-hierarchy-model)** — Code for *The Random Hierarchy Model* (Physical Review X 2024)
-- **[scale_detection_1d](https://github.com/UmbertoTomasini/scale_detection_1d)** — Code for *How Deep CNNs Lose Spatial Information with Training* (MLST 2023)
-- **[KRR_FailureSuccess_Spectral_bias](https://github.com/UmbertoTomasini/KRR_FailureSuccess_Spectral_bias)** — Code for *Spectral Bias in Laplace Kernel Ridge Regression* (ICML 2022 Spotlight)
 
