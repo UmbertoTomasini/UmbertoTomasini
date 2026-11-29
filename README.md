@@ -4,14 +4,6 @@ Applied AI Scientist at **Mistral AI** in Paris, working on multimodal foundatio
 
 Previously completed a [PhD at EPFL](https://infoscience.epfl.ch/entities/publication/9ea458e9-c2ed-4f23-84d4-c99c7ec1cb42) on scaling laws and generalization in deep learning, and interned as an Applied Scientist at AWS AI Labs in Pasadena working on LLM reasoning with constraints.
 
-**Links**
-
-- Website: [umbertotomasini.github.io](https://umbertotomasini.github.io)
-- Hugging Face: [huggingface.co/umberto-tomasini](https://huggingface.co/umberto-tomasini)
-- Google Scholar: [Publications](https://scholar.google.com/citations?user=cQqn1TQAAAAJ)
-- LinkedIn: [umberto-maria-tomasini](https://www.linkedin.com/in/umberto-maria-tomasini-4289671aa/)
-- X: [@umt841](https://x.com/umt841)
-
 **Selected Releases**
 
 - **[Clipstral](https://huggingface.co/mistralai/mistral-multimodal-embed-1B)** — State-of-the-art image and video embedding model (Mistral AI)
