@@ -6,7 +6,7 @@ Previously completed a [PhD at EPFL](https://infoscience.epfl.ch/entities/public
 
 **Links**
 
-- Website & CV: [umbertotomasini.github.io](https://umbertotomasini.github.io) · [CV (PDF)](https://umbertotomasini.github.io/cv.pdf)
+- Website: [umbertotomasini.github.io](https://umbertotomasini.github.io)
 - Hugging Face: [huggingface.co/umberto-tomasini](https://huggingface.co/umberto-tomasini)
 - Google Scholar: [Publications](https://scholar.google.com/citations?user=cQqn1TQAAAAJ)
 - LinkedIn: [umberto-maria-tomasini](https://www.linkedin.com/in/umberto-maria-tomasini-4289671aa/)
